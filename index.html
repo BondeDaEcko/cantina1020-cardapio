@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cantina 1020 - Cardapio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #fff8f0; color: #333; }
+    header { background: #c0392b; color: white; text-align: center; padding: 30px 20px 20px; }
+    header h1 { font-size: 2.2rem; letter-spacing: 2px; }
+    header p { font-size: 1rem; margin-top: 6px; opacity: 0.9; }
+    .banner { background: #e74c3c; color: white; text-align: center; padding: 10px; font-size: 0.95rem; }
+    .container { max-width: 900px; margin: 30px auto; padding: 0 16px; }
+    .category { margin-bottom: 36px; }
+    .category h2 { font-size: 1.3rem; color: #c0392b; border-bottom: 3px solid #c0392b; padding-bottom: 8px; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 1px; }
+    .items { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+    .item { background: white; border-radius: 12px; padding: 18px 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); display: flex; justify-content: space-between; align-items: center; }
+    .item-name { font-weight: 600; font-size: 1rem; }
+    .item-desc { font-size: 0.82rem; color: #777; margin-top: 3px; }
+    .item-price { font-weight: 700; font-size: 1.05rem; color: #c0392b; white-space: nowrap; margin-left: 12px; }
+    footer { text-align: center; padding: 24px; background: #c0392b; color: white; font-size: 0.88rem; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header><h1>Cantina 1020</h1><p>Sabor e qualidade para o seu dia a dia</p></header>
+  <div class="banner">Funcionamento: Seg a Sex - 7h as 17h</div>
+  <div class="container">
+    <div class="category"><h2>Lanches e Salgados</h2><div class="items">
+      <div class="item"><div><div class="item-name">Coxinha</div><div class="item-desc">Frango com catupiry</div></div><div class="item-price">R$ 5,00</div></div>
+      <div class="item"><div><div class="item-name">Pao de Queijo</div><div class="item-desc">Fresquinho</div></div><div class="item-price">R$ 4,00</div></div>
+      <div class="item"><div><div class="item-name">Esfirra</div><div class="item-desc">Carne ou frango</div></div><div class="item-price">R$ 5,00</div></div>
+      <div class="item"><div><div class="item-name">Sanduiche Natural</div><div class="item-desc">Peito de peru e queijo</div></div><div class="item-price">R$ 9,00</div></div>
+      <div class="item"><div><div class="item-name">Misto Quente</div><div class="item-desc">Pao presunto e queijo</div></div><div class="item-price">R$ 8,00</div></div>
+      <div class="item"><div><div class="item-name">Pastel</div><div class="item-desc">Carne frango ou queijo</div></div><div class="item-price">R$ 6,00</div></div>
+    </div></div>
+    <div class="category"><h2>Refeicoes</h2><div class="items">
+      <div class="item"><div><div class="item-name">Prato Feito</div><div class="item-desc">Arroz feijao carne e salada</div></div><div class="item-price">R$ 18,00</div></div>
+      <div class="item"><div><div class="item-name">Prato Executivo</div><div class="item-desc">PF mais suco e sobremesa</div></div><div class="item-price">R$ 25,00</div></div>
+      <div class="item"><div><div class="item-name">Frango Grelhado</div><div class="item-desc">Com arroz e legumes</div></div><div class="item-price">R$ 20,00</div></div>
+      <div class="item"><div><div class="item-name">Massa ao Molho</div><div class="item-desc">Bolonhesa ou ao sugo</div></div><div class="item-price">R$ 16,00</div></div>
+    </div></div>
+    <div class="category"><h2>Bebidas</h2><div class="items">
+      <div class="item"><div><div class="item-name">Cafe Expresso</div><div class="item-desc">Curto ou longo</div></div><div class="item-price">R$ 4,00</div></div>
+      <div class="item"><div><div class="item-name">Cappuccino</div><div class="item-desc">Com espuma de leite</div></div><div class="item-price">R$ 7,00</div></div>
+      <div class="item"><div><div class="item-name">Suco Natural</div><div class="item-desc">Laranja limao ou maracuja</div></div><div class="item-price">R$ 8,00</div></div>
+      <div class="item"><div><div class="item-name">Refrigerante</div><div class="item-desc">Lata 350ml</div></div><div class="item-price">R$ 6,00</div></div>
+      <div class="item"><div><div class="item-name">Agua Mineral</div><div class="item-desc">500ml</div></div><div class="item-price">R$ 3,00</div></div>
+    </div></div>
+    <div class="category"><h2>Sobremesas</h2><div class="items">
+      <div class="item"><div><div class="item-name">Bolo do Dia</div><div class="item-desc">Pergunte o sabor</div></div><div class="item-price">R$ 6,00</div></div>
+      <div class="item"><div><div class="item-name">Pudim</div><div class="item-desc">Caseiro porcao individual</div></div><div class="item-price">R$ 7,00</div></div>
+      <div class="item"><div><div class="item-name">Brigadeiro</div><div class="item-desc">Unidade</div></div><div class="item-price">R$ 3,00</div></div>
+    </div></div>
+  </div>
+  <footer><p>Cantina 1020 | Atendimento rapido e com carinho</p></footer>
+</body>
+</html>
